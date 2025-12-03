@@ -1,0 +1,59 @@
+{
+  "cookies": [
+    {
+      "name": "twk_idm_key",
+      "value": "vy__ccLO5BqnrHJzJmsh-",
+      "domain": "ads-acc.unestgroup.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "TawkConnectionTime",
+      "value": "0",
+      "domain": "ads-acc.unestgroup.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "twk_uuid_67f0d528a25edd190d3869f3",
+      "value": "%7B%22uuid%22%3A%221.7xakskwZ6R2zmYmfrTaVpIZLl11cMyE1cshIXSseuYlkFu9VyOpIrPt3MPgwbh4pFVNQNxGFQ3tiTLVclzOaHmtTl32S2wKlEQu8uofeUSYNpbDRAKb79y91%22%2C%22version%22%3A3%2C%22domain%22%3A%22unestgroup.com%22%2C%22ts%22%3A1764733428811%7D",
+      "domain": ".unestgroup.com",
+      "path": "/",
+      "expires": 1780285428,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "directus_session_token",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImI3NWJjNjY0LTk5ZWUtNDJkNi04MjI5LTQ0ZmJkYzE0NWYwYSIsInJvbGUiOiI1NWFiYTU1YS01YTYyLTRmMzMtODg2ZC1jNThkYmY3YTYzZGUiLCJhcHBfYWNjZXNzIjpmYWxzZSwiYWRtaW5fYWNjZXNzIjpmYWxzZSwic2Vzc2lvbiI6InZmb3kwWHlQZHZDZjFkRFNKcWdUNjBDQjVXdmJnMnpkVk8wM0xwUWVpb0xBZ3dmWjd6aDBrSTBuX1lpZFFISVciLCJpYXQiOjE3NjQ3MzM0MzAsImV4cCI6MTc2NDgxOTgzMCwiaXNzIjoiZGlyZWN0dXMifQ.nBjd4tbqby-jqcLZLkEi7qFW8O5ExcQW7eOZmy9UtPM",
+      "domain": "ads-acc.unestgroup.com",
+      "path": "/",
+      "expires": 1764819831.959076,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://ads-acc.unestgroup.com",
+      "localStorage": [
+        {
+          "name": "twk_67f0d528a25edd190d3869f3",
+          "value": "vsa29.tawk.to"
+        },
+        {
+          "name": "twk_token_67f0d528a25edd190d3869f3",
+          "value": "eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InZpc2l0b3ItYXBwbGljYXRpb24tc2VydmVyLTIwMjEwMjIifQ.eyJwaWQiOiI2N2YwZDUyOGEyNWVkZDE5MGQzODY5ZjMiLCJ2aWQiOiI2N2YwZDUyOGEyNWVkZDE5MGQzODY5ZjMtZDA2SzA2NXJIeVNqaXhhOVpFMHFaIiwic2lkIjoiNjkyZmIxZjM2MzQxMWZlYmI1MTk3YTg1IiwiaWF0IjoxNzY0NzMzNDI3LCJleHAiOjE3NjQ3MzUyMjcsImp0aSI6IkJsNndZQ2g1eW9LUWhxYzVrWi1jNiJ9.o_ZPpH3LhodP_BteJoha8lY_yhA-yp1puYFwE75fqNqOvyDo9tBg_d1OJ0rv15v417vY2gSOEzyWL8AL0cLQEg"
+        }
+      ]
+    }
+  ]
+}

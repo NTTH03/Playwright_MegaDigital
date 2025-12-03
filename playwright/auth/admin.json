@@ -1,0 +1,29 @@
+{
+  "cookies": [
+    {
+      "name": "directus_session_token",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImQ4NjQ3M2E5LTBhYTctNGVmOS04Mjk5LTAyZGZkNTgzYzk3MCIsInJvbGUiOiJiYWVkZGM3YS04YTQ5LTRiMTQtYWU5Ny04ZGFlMTk0YjkxYjMiLCJhcHBfYWNjZXNzIjp0cnVlLCJhZG1pbl9hY2Nlc3MiOnRydWUsInNlc3Npb24iOiJDR1FDbnZyVWdUckY0dTFUcW5yNTRVX0NxeXNrWElVVGYxcUZ3NVJlZ281ekpSUEh3d19NMVFSbjM4SVYxRU85IiwiaWF0IjoxNzY0NzMzNDM0LCJleHAiOjE3NjQ4MTk4MzQsImlzcyI6ImRpcmVjdHVzIn0.EwgF8o0MokkxlGlmHbE0FfhPTzHb6je7t2Q6LdLFQ_o",
+      "domain": "ads-acc.unestgroup.com",
+      "path": "/",
+      "expires": 1764819835.324829,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://ads-acc.unestgroup.com",
+      "localStorage": [
+        {
+          "name": "app-store-navbar-open",
+          "value": "true"
+        },
+        {
+          "name": "app-store-sidebar-open",
+          "value": "true"
+        }
+      ]
+    }
+  ]
+}
